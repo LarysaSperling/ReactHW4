@@ -1,0 +1,13 @@
+.wrapper {
+  width: 100%;
+  max-width: 600px;
+}
+
+.select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}

@@ -1,0 +1,24 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.button {
+  height: 34px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.message {
+  margin: 4px 0 0;
+}

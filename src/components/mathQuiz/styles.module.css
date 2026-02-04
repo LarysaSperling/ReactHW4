@@ -1,0 +1,31 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 360px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.title {
+  margin: 0 0 12px;
+}
+
+.score {
+  margin-bottom: 14px;
+}
+
+.points {
+  font-weight: bold;
+}
+
+.task {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
